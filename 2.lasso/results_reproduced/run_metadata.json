@@ -1,0 +1,26 @@
+{
+  "zip_path": "/Users/yanlinlv/Documents/Codex/2026-12-11/zh/outputs/Person2_Lasso_Runnable_Package/data/intraday.zip",
+  "rows": 870870,
+  "assets": [
+    "ABR",
+    "AMZN",
+    "ASML",
+    "BA",
+    "COIN",
+    "GS",
+    "NET",
+    "NFLX",
+    "NIO",
+    "NKE",
+    "NVDA",
+    "TSLA",
+    "UAL",
+    "UBS",
+    "ZNGA"
+  ],
+  "feature_counts": {
+    "trade_only": 59,
+    "trade_quote": 77
+  },
+  "elapsed_seconds": 1052.0512080192566
+}

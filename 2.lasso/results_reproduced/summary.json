@@ -1,0 +1,226 @@
+{
+  "alpha_grid": [
+    0.03,
+    0.01,
+    0.003,
+    0.001,
+    0.0003,
+    0.0001
+  ],
+  "best_models": [
+    {
+      "horizon": 5,
+      "pipeline": "individual",
+      "feature_set": "trade_quote",
+      "n": 90860,
+      "mae": 0.35259075494110625,
+      "rmse": 0.4950601483841916,
+      "oos_r2_vs_baseline": 0.41090526536950467,
+      "qlike": 0.48138008631380363,
+      "spearman": 0.7483869202051743,
+      "baseline_rmse": 0.6450084395706646,
+      "baseline_qlike": 2738.8897533726313
+    },
+    {
+      "horizon": 15,
+      "pipeline": "individual",
+      "feature_set": "trade_quote",
+      "n": 88500,
+      "mae": 0.22661761759333296,
+      "rmse": 0.2916173426694799,
+      "oos_r2_vs_baseline": 0.3330112801757893,
+      "qlike": 0.19978527250862393,
+      "spearman": 0.8563662909883278,
+      "baseline_rmse": 0.35707060846910016,
+      "baseline_qlike": 10.488257089101294
+    },
+    {
+      "horizon": 30,
+      "pipeline": "individual",
+      "feature_set": "trade_quote",
+      "n": 84960,
+      "mae": 0.19039410006440458,
+      "rmse": 0.2447523069435986,
+      "oos_r2_vs_baseline": 0.33767905468680603,
+      "qlike": 0.14629715611109723,
+      "spearman": 0.8866360887900981,
+      "baseline_rmse": 0.30074093753582853,
+      "baseline_qlike": 0.1987372945302438
+    }
+  ],
+  "ablation": [
+    {
+      "pipeline": "individual",
+      "horizon": 5,
+      "trade_only": 0.49664875900159167,
+      "trade_quote": 0.4950601483841916,
+      "quote_rmse_change_pct": -0.3198660197185732
+    },
+    {
+      "pipeline": "individual",
+      "horizon": 15,
+      "trade_only": 0.2943684815549578,
+      "trade_quote": 0.2916173426694799,
+      "quote_rmse_change_pct": -0.934590167719529
+    },
+    {
+      "pipeline": "individual",
+      "horizon": 30,
+      "trade_only": 0.24719289793281074,
+      "trade_quote": 0.2447523069435986,
+      "quote_rmse_change_pct": -0.9873224553059501
+    },
+    {
+      "pipeline": "pooled",
+      "horizon": 5,
+      "trade_only": 0.5161160430041053,
+      "trade_quote": 0.5110487071328524,
+      "quote_rmse_change_pct": -0.9818210342305789
+    },
+    {
+      "pipeline": "pooled",
+      "horizon": 15,
+      "trade_only": 0.32605392211557777,
+      "trade_quote": 0.3166107101248931,
+      "quote_rmse_change_pct": -2.896211746024413
+    },
+    {
+      "pipeline": "pooled",
+      "horizon": 30,
+      "trade_only": 0.2844096441379946,
+      "trade_quote": 0.27245584550797775,
+      "quote_rmse_change_pct": -4.203021548811082
+    },
+    {
+      "pipeline": "pooled_asset_norm",
+      "horizon": 5,
+      "trade_only": 0.49955213422825234,
+      "trade_quote": 0.49637544071482037,
+      "quote_rmse_change_pct": -0.6359083058146808
+    },
+    {
+      "pipeline": "pooled_asset_norm",
+      "horizon": 15,
+      "trade_only": 0.2986352944828509,
+      "trade_quote": 0.29412889367477923,
+      "quote_rmse_change_pct": -1.5089980626286859
+    },
+    {
+      "pipeline": "pooled_asset_norm",
+      "horizon": 30,
+      "trade_only": 0.25072880744808773,
+      "trade_quote": 0.2466856488523269,
+      "quote_rmse_change_pct": -1.6125624482132728
+    }
+  ],
+  "mean_zero_share": [
+    {
+      "pipeline": "individual",
+      "feature_set": "trade_only",
+      "horizon": 5,
+      "zero_share": 0.24745762711864405
+    },
+    {
+      "pipeline": "individual",
+      "feature_set": "trade_only",
+      "horizon": 15,
+      "zero_share": 0.3310734463276836
+    },
+    {
+      "pipeline": "individual",
+      "feature_set": "trade_only",
+      "horizon": 30,
+      "zero_share": 0.3231638418079096
+    },
+    {
+      "pipeline": "individual",
+      "feature_set": "trade_quote",
+      "horizon": 5,
+      "zero_share": 0.380952380952381
+    },
+    {
+      "pipeline": "individual",
+      "feature_set": "trade_quote",
+      "horizon": 15,
+      "zero_share": 0.3541125541125541
+    },
+    {
+      "pipeline": "individual",
+      "feature_set": "trade_quote",
+      "horizon": 30,
+      "zero_share": 0.3887445887445888
+    },
+    {
+      "pipeline": "pooled",
+      "feature_set": "trade_only",
+      "horizon": 5,
+      "zero_share": 0.13559322033898302
+    },
+    {
+      "pipeline": "pooled",
+      "feature_set": "trade_only",
+      "horizon": 15,
+      "zero_share": 0.05084745762711862
+    },
+    {
+      "pipeline": "pooled",
+      "feature_set": "trade_only",
+      "horizon": 30,
+      "zero_share": 0.22033898305084743
+    },
+    {
+      "pipeline": "pooled",
+      "feature_set": "trade_quote",
+      "horizon": 5,
+      "zero_share": 0.11688311688311692
+    },
+    {
+      "pipeline": "pooled",
+      "feature_set": "trade_quote",
+      "horizon": 15,
+      "zero_share": 0.1298701298701299
+    },
+    {
+      "pipeline": "pooled",
+      "feature_set": "trade_quote",
+      "horizon": 30,
+      "zero_share": 0.10389610389610393
+    },
+    {
+      "pipeline": "pooled_asset_norm",
+      "feature_set": "trade_only",
+      "horizon": 5,
+      "zero_share": 0.0821917808219178
+    },
+    {
+      "pipeline": "pooled_asset_norm",
+      "feature_set": "trade_only",
+      "horizon": 15,
+      "zero_share": 0.12328767123287676
+    },
+    {
+      "pipeline": "pooled_asset_norm",
+      "feature_set": "trade_only",
+      "horizon": 30,
+      "zero_share": 0.09589041095890416
+    },
+    {
+      "pipeline": "pooled_asset_norm",
+      "feature_set": "trade_quote",
+      "horizon": 5,
+      "zero_share": 0.1208791208791209
+    },
+    {
+      "pipeline": "pooled_asset_norm",
+      "feature_set": "trade_quote",
+      "horizon": 15,
+      "zero_share": 0.1648351648351648
+    },
+    {
+      "pipeline": "pooled_asset_norm",
+      "feature_set": "trade_quote",
+      "horizon": 30,
+      "zero_share": 0.21978021978021978
+    }
+  ]
+}

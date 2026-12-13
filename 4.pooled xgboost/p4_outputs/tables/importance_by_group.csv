@@ -1,0 +1,34 @@
+pipeline,horizon,group,gain_share
+pooled_id_norm,15,activity,0.11164719421696966
+pooled_id_norm,15,asset ID,0.023774244417935964
+pooled_id_norm,15,calendar,0.018727553676509637
+pooled_id_norm,15,cross-asset,0.06453308567108715
+pooled_id_norm,15,price / volatility,0.7286185070988034
+pooled_id_norm,15,quote,0.05269941491869417
+pooled_id_norm,30,activity,0.11717795199971075
+pooled_id_norm,30,asset ID,0.020366323470846336
+pooled_id_norm,30,calendar,0.01619318972384175
+pooled_id_norm,30,cross-asset,0.05834297785415227
+pooled_id_norm,30,price / volatility,0.740273412688779
+pooled_id_norm,30,quote,0.047646144262669866
+pooled_id_norm,5,activity,0.1176285459502725
+pooled_id_norm,5,asset ID,0.0315688911286221
+pooled_id_norm,5,calendar,0.01786864686418507
+pooled_id_norm,5,cross-asset,0.057054800871215186
+pooled_id_norm,5,price / volatility,0.7195770109487261
+pooled_id_norm,5,quote,0.05630210423697905
+pooled_noid,15,activity,0.04124293986632409
+pooled_noid,15,calendar,0.014900646327997282
+pooled_noid,15,cross-asset,0.011808891405458445
+pooled_noid,15,price / volatility,0.9043159581801598
+pooled_noid,15,quote,0.027731564220060404
+pooled_noid,30,activity,0.04104657204208288
+pooled_noid,30,calendar,0.014001863588323773
+pooled_noid,30,cross-asset,0.010814268291857512
+pooled_noid,30,price / volatility,0.9086365920139032
+pooled_noid,30,quote,0.025500704063832577
+pooled_noid,5,activity,0.045931578988972516
+pooled_noid,5,calendar,0.017756072109612133
+pooled_noid,5,cross-asset,0.013227231992716896
+pooled_noid,5,price / volatility,0.8932851209679346
+pooled_noid,5,quote,0.029799995940763907

@@ -1,0 +1,16 @@
+feature,gain,share,group,pipeline,horizon
+rv_past_30,1602.6824951171875,0.30000399730407573,price / volatility,pooled_noid,5
+rv_past_15,760.5250854492188,0.1423616757404631,price / volatility,pooled_noid,5
+range_15,665.8272705078125,0.12463531814628086,price / volatility,pooled_noid,5
+range_1,558.9822998046875,0.10463515067678429,price / volatility,pooled_noid,5
+range_30,493.9663696289063,0.09246490547812389,price / volatility,pooled_noid,5
+range_5,423.8457336425781,0.07933911721158124,price / volatility,pooled_noid,5
+prev_session_rv,76.26805877685547,0.014276516134286354,price / volatility,pooled_noid,5
+dist_high_15,44.725399017333984,0.00837208775106692,price / volatility,pooled_noid,5
+trade_ticks_mean_5,39.48255920410156,0.007390687563577089,activity,pooled_noid,5
+minute_of_day,39.23482894897461,0.007344315267743278,calendar,pooled_noid,5
+other_assets_rv_past_15,32.192344665527344,0.006026042033698362,cross-asset,pooled_noid,5
+dist_high_5,30.06992530822754,0.005628749186808604,price / volatility,pooled_noid,5
+tod_cos,29.37335968017578,0.005498359996537407,calendar,pooled_noid,5
+dist_high_30,24.95343780517578,0.004671000719630368,price / volatility,pooled_noid,5
+spread_std_15,19.79619026184082,0.003705622434910298,quote,pooled_noid,5

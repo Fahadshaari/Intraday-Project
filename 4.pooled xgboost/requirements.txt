@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib>=3.5
+xgboost>=1.7
+pyarrow
+scipy
+ipython
