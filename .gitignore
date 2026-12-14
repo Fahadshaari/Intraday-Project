@@ -6,3 +6,5 @@ intraday.zip
 
 __pycache__/
 *.pyc
+
+predictions_p3.csv
